@@ -18,7 +18,7 @@ The real ControlCenter's XPC and entitlement surface for Wi-Fi (from its entitle
 4. Verify against Apple: REA of CoreWLAN in the dyld cache, the real protocol of `com.apple.private.corewifi-xpc` observed on a Mac with Wi-Fi.
 
 ## Existing code to reuse
-`SDK` (CoreWLAN, CoreWiFi), `d/bsd/airportd`, `apps/topbar/WifiPanel.m` (the earlier Wi-Fi panel), `apps/controlcenter-cocoa/CCPlatform.c` (`ccp_wifi_*` bindings with `ifconfig`).
+`SDK` (CoreWLAN, CoreWiFi), `d/bsd/airportd`, `apps/controlcenter-cocoa/CCPlatform.c` (`ccp_wifi_*` bindings with `ifconfig`).
 
 ## Rules for this repository
 - Our code: BSD-2-Clause. Apple files are never copied here: reference material is read from the user's own Mac (`macdeps`), notes and measured values are written in our own words (`docs/`).
